@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" class="drawer-preboot">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f5" />
+    <title>Prawns Koliwada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=halo-stage-1" />
+  </head>
+  <body class="drawer-restoring">
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Conversation history">
+        <div class="sidebar-head">
+          <a class="brand" href="#" aria-label="Prawns Koliwada home">
+            <span class="brand-mark">P</span>
+            <span>Prawns Koliwada</span>
+          </a>
+          <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="Hide sidebar" title="Hide sidebar">
+            <img src="assets/drawer-arrow.svg" alt="" />
+          </button>
+        </div>
+
+        <nav class="drawer-navigation" aria-label="Chat navigation">
+          <button class="drawer-nav-item" id="new-chat" type="button">
+            <span class="drawer-new-icon"><img src="assets/drawer-new-circle.svg" alt=""><img src="assets/drawer-plus.svg" alt=""></span>
+            <span>New Chat</span>
+          </button>
+          <button class="drawer-nav-item" id="all-chats" type="button">
+            <img src="assets/drawer-chats.svg" alt="" />
+            <span>All chats</span>
+          </button>
+          <button class="drawer-nav-item" id="projects" type="button">
+            <span class="projects-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Projects</span>
+          </button>
+        </nav>
+
+        <section class="filter-groups" id="filter-groups" aria-label="Conversation filters">
+          <div class="filter-groups-title" aria-hidden="true">
+            <span>Rea as per AI</span>
+          </div>
+          <div class="filter-group is-expanded">
+            <div class="filter-group-head">
+              <button class="filter-enable" type="button" role="switch" aria-checked="true" aria-label="Disable Demographics"><span class="filter-switch" aria-hidden="true"></span></button>
+              <button class="filter-group-toggle" type="button" aria-expanded="true"><span>Demographics</span><img src="assets/drawer-arrow.svg" alt="" /></button>
+            </div>
+            <div class="filter-options" role="group" aria-label="Demographics options">
+              <button class="filter-option" type="button" aria-pressed="true"><span>Age</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Religion</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Ethnicity</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-head">
+              <button class="filter-enable" type="button" role="switch" aria-checked="true" aria-label="Disable Health"><span class="filter-switch" aria-hidden="true"></span></button>
+              <button class="filter-group-toggle" type="button" aria-expanded="false"><span>Health</span><img src="assets/drawer-arrow.svg" alt="" /></button>
+            </div>
+            <div class="filter-options" role="group" aria-label="Health options">
+              <button class="filter-option" type="button" aria-pressed="true"><span>Wellness</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Fitness</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Nutrition</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-head">
+              <button class="filter-enable" type="button" role="switch" aria-checked="true" aria-label="Disable Professional"><span class="filter-switch" aria-hidden="true"></span></button>
+              <button class="filter-group-toggle" type="button" aria-expanded="false"><span>Professional</span><img src="assets/drawer-arrow.svg" alt="" /></button>
+            </div>
+            <div class="filter-options" role="group" aria-label="Professional options">
+              <button class="filter-option" type="button" aria-pressed="true"><span>Industry</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Role</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Seniority</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-head">
+              <button class="filter-enable" type="button" role="switch" aria-checked="true" aria-label="Disable Prompting style"><span class="filter-switch" aria-hidden="true"></span></button>
+              <button class="filter-group-toggle" type="button" aria-expanded="false"><span>Prompting style</span><img src="assets/drawer-arrow.svg" alt="" /></button>
+            </div>
+            <div class="filter-options" role="group" aria-label="Prompting style options">
+              <button class="filter-option" type="button" aria-pressed="true"><span>Concise</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Detailed</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+              <button class="filter-option" type="button" aria-pressed="true"><span>Creative</span><span class="filter-option-mark" aria-hidden="true">×</span></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="recent-sheet" id="recent-sheet" aria-label="Recent chats">
+          <div class="recent-head">
+            <p>Recent</p>
+            <button class="recent-arrow" id="recent-arrow" type="button" aria-label="Show more recent chats" aria-expanded="false">
+              <img src="assets/drawer-arrow.svg" alt="" />
+            </button>
+          </div>
+          <nav class="history" aria-label="Recent chats"><div id="history-list"></div></nav>
+          <button class="show-history" id="show-history" type="button">Show more...</button>
+        </section>
+
+        <div class="sidebar-foot">
+          <img class="drawer-avatar" src="assets/rea-profile.png" alt="Rea" />
+          <span class="profile-copy"><strong>Rea</strong><small>Personal</small></span>
+        </div>
+      </aside>
+
+      <aside class="sidebar-rail" id="sidebar-rail" aria-label="Compact navigation">
+        <button class="rail-button rail-expand" id="sidebar-open" type="button" aria-label="Open sidebar" aria-expanded="false" title="Open sidebar">
+          <span class="brand-mark">P</span>
+        </button>
+        <nav class="rail-navigation" aria-label="Compact chat navigation">
+          <button class="rail-button" id="rail-new-chat" type="button" aria-label="New Chat" title="New Chat">
+            <span class="drawer-new-icon"><img src="assets/drawer-new-circle.svg" alt=""><img src="assets/drawer-plus.svg" alt=""></span>
+          </button>
+          <button class="rail-button" id="rail-all-chats" type="button" aria-label="All chats" title="All chats">
+            <img src="assets/drawer-chats.svg" alt="" />
+          </button>
+          <button class="rail-button" id="rail-projects" type="button" aria-label="Projects" title="Projects">
+            <span class="projects-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </nav>
+        <img class="rail-avatar" src="assets/rea-profile.png" alt="Rea profile" />
+      </aside>
+
+      <main class="chat-main">
+        <div class="conversation-pane">
+        <header class="topbar">
+          <div>
+            <p class="chat-title" id="chat-title">New conversation</p>
+            <p class="chat-subtitle">Ask, explore, and refine</p>
+          </div>
+          <button class="summary-toggle" id="summary-toggle" type="button" aria-label="Hide summary drawer" aria-expanded="true" hidden>
+            <img src="assets/right-drawer-toggle.svg" alt="" />
+          </button>
+        </header>
+
+        <section class="chat-scroll" id="chat-scroll" aria-label="Conversation" aria-live="polite">
+          <div class="empty-state" id="empty-state">
+            <span class="empty-mark">P</span>
+            <h1>Take a step forward.</h1>
+            <p>Ask a question, add a file, or use your voice. We’ll keep the context as the conversation develops.</p>
+          </div>
+          <div class="messages" id="messages"></div>
+          <section class="all-chats-view" id="all-chats-view" hidden>
+            <div class="all-chats-heading"><p>History</p><h1>All chats</h1></div>
+            <div class="all-chats-list" id="all-chats-list"></div>
+          </section>
+        </section>
+
+        <section class="scaffolding-layer" id="scaffolding-layer" aria-label="Prompt guidance" aria-live="polite" hidden></section>
+
+        <div class="composer-region">
+          <button class="stop-button" id="stop-button" type="button" hidden>
+            <span></span> Stop generating
+          </button>
+
+          <div class="attachment-tray" id="attachment-tray" hidden></div>
+
+          <form class="composer" id="composer" aria-label="Message Prawns Koliwada">
+            <button class="attach-button" type="button" aria-label="Attach files" title="Attach files">
+              <img src="assets/plus.svg" alt="" />
+            </button>
+
+            <label class="sr-only" for="prompt">Message Prawns Koliwada</label>
+            <textarea id="prompt" rows="1" placeholder="Take a step forward. Ask something" maxlength="4000"></textarea>
+
+            <button class="microphone-button" type="button" aria-label="Start voice input" aria-pressed="false" title="Start voice input">
+              <span aria-hidden="true">
+                <img class="mic-circle" src="assets/send-circle.svg" alt="" />
+                <img class="mic-glyph" src="assets/send-arrow.svg" alt="" />
+              </span>
+            </button>
+
+            <button class="send-button" type="submit" aria-label="Send" disabled>
+              <img src="assets/send-button-icon.svg" alt="" />
+              <span>Send</span>
+            </button>
+
+            <input id="file-input" type="file" hidden multiple accept="image/*,.pdf,.txt,.doc,.docx" />
+          </form>
+
+          <p class="composer-status" id="status" role="status" aria-live="polite">Enter to send · Shift + Enter for a new line</p>
+        </div>
+        </div>
+        <aside class="summary-drawer" id="summary-drawer" aria-label="Conversation summary">
+          <div class="summary-head">
+            <div><p>Summary</p><h2>Current chat</h2></div>
+            <button class="summary-close" id="summary-close" type="button" aria-label="Hide summary drawer" title="Hide summary drawer"><img src="assets/drawer-arrow.svg" alt=""></button>
+          </div>
+          <div class="summary-cells" id="summary-cells"></div>
+          <div class="summary-icon-box" id="summary-icon-box" aria-label="Prawns Koliwada is always cooking">
+            <div class="cooking-scene" aria-hidden="true">
+              <span class="cooking-glow"></span>
+              <img class="cooking-pot-logo" src="assets/prawns-koliwada-cooking-transparent.png" alt="" />
+              <i class="cooking-steam steam-one"></i>
+              <i class="cooking-steam steam-two"></i>
+              <i class="cooking-steam steam-three"></i>
+              <i class="cooking-bubble bubble-one"></i>
+              <i class="cooking-bubble bubble-two"></i>
+              <i class="cooking-bubble bubble-three"></i>
+            </div>
+          </div>
+        </aside>
+      </main>
+      <div class="sidebar-scrim" id="sidebar-scrim"></div>
+      <div class="summary-scrim" id="summary-scrim"></div>
+    </div>
+    <script src="app.js?v=halo-stage-3"></script>
+  </body>
+</html>
